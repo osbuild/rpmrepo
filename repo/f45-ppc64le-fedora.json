@@ -1,0 +1,7 @@
+{
+        "base-url": "https://dl.fedoraproject.org/pub/fedora-secondary/releases/45/Everything/ppc64le/os/",
+        "platform-id": "f45",
+        "singleton": "20261209",
+        "snapshot-id": "f45-ppc64le-fedora",
+        "storage": "public"
+}

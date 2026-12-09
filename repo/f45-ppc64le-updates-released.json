@@ -1,0 +1,6 @@
+{
+        "base-url": "https://dl.fedoraproject.org/pub/fedora-secondary/updates/45/Everything/ppc64le/",
+        "platform-id": "f45",
+        "snapshot-id": "f45-ppc64le-updates-released",
+        "storage": "public"
+}
