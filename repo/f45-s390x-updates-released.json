@@ -1,0 +1,6 @@
+{
+        "base-url": "https://dl.fedoraproject.org/pub/fedora-secondary/updates/45/Everything/s390x/",
+        "platform-id": "f45",
+        "snapshot-id": "f45-s390x-updates-released",
+        "storage": "public"
+}

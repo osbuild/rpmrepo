@@ -404,15 +404,6 @@ rhel:
 
 fedora:
 # stable releases
-- release: '43'
-  stream: releases
-  singleton: '20260106'
-  repo_name:
-    - Everything
-- release: '43'
-  stream: updates
-  repo_name:
-    - Everything
 - release: '44'
   stream: releases
   singleton: '20260430'
@@ -422,10 +413,15 @@ fedora:
   stream: updates
   repo_name:
     - Everything
-
-# branched, in -development release
 - release: '45'
-  stream: development
+  stream: releases
+  singleton: '20261209'
+  repo_name:
+    - Everything
+- release: '45'
+  stream: updates
+  repo_name:
+    - Everything
 
 # RISC-V uses rolling Koji build repositories rather than the release mirrors.
 - release: '44'

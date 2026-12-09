@@ -1,0 +1,7 @@
+{
+        "base-url": "https://dl.fedoraproject.org/pub/fedora-secondary/releases/45/Everything/s390x/os/",
+        "platform-id": "f45",
+        "singleton": "20261209",
+        "snapshot-id": "f45-s390x-fedora",
+        "storage": "public"
+}
