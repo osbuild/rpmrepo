@@ -1,0 +1,6 @@
+{
+        "base-url": "https://composes.stream.centos.org/stream-11/production/latest-CentOS-Stream-11/compose/BaseOS/ppc64le/os/",
+        "platform-id": "el11",
+        "snapshot-id": "cs11-ppc64le-baseos",
+        "storage": "public"
+}
